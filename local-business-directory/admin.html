@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin Login | India Local Connect</title>
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#2563eb">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="admin-page">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="India Local Connect home">
+        <span class="brand-mark">IL</span>
+        <span>
+          <strong>India Local Connect</strong>
+          <small>Admin control center</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Admin navigation">
+        <a href="index.html">Public Site</a>
+        <a href="#adminDashboard">Dashboard</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="admin-login-view" id="adminLoginView">
+        <form class="admin-login-card" id="adminLoginForm">
+          <p class="eyebrow">Protected admin area</p>
+          <h1>Admin login</h1>
+          <p class="muted">Demo credentials are provided for review. Replace this with OTP/JWT authentication before production.</p>
+          <label>
+            <span>Email or phone</span>
+            <input id="adminLoginId" autocomplete="username" required value="admin@indialocalconnect.local">
+          </label>
+          <label>
+            <span>Password</span>
+            <input id="adminPassword" type="password" autocomplete="current-password" required value="Admin@123">
+          </label>
+          <button class="primary-btn" type="submit">Login to Admin</button>
+          <p class="form-status" id="adminLoginStatus">Demo login: admin@indialocalconnect.local / Admin@123</p>
+        </form>
+      </section>
+
+      <section class="section admin-section hidden" id="adminDashboard">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Admin dashboard</p>
+            <h2>Control center for users, listings, ads, leads, and subscriptions</h2>
+          </div>
+          <button class="ghost-btn" type="button" id="adminLogout">Logout</button>
+        </div>
+        <div class="dashboard-grid">
+          <article><span>Total revenue</span><strong>Rs.8.4L</strong><small>Subscriptions, boosts, city ads</small></article>
+          <article><span>Pending approvals</span><strong>128</strong><small>City-wise moderation queue</small></article>
+          <article><span>Ad impressions</span><strong>12.7M</strong><small>Header, footer, sidebar, popup</small></article>
+          <article><span>Verified listings</span><strong>42,850</strong><small>Phone, SMS, email, documents</small></article>
+        </div>
+        <div class="admin-panels">
+          <article>
+            <h3>User management</h3>
+            <p>Check users, owner accounts, city admins, phone numbers, cities, and account status.</p>
+          </article>
+          <article>
+            <h3>Listing moderation</h3>
+            <p>Approve, reject, verify, and review business listings submitted by owners.</p>
+          </article>
+          <article>
+            <h3>Revenue operations</h3>
+            <p>Review subscriptions, GST invoices, leads, ad packages, and paid visibility.</p>
+          </article>
+        </div>
+        <div class="admin-console" aria-label="Admin data console">
+          <div class="admin-toolbar">
+            <div>
+              <p class="eyebrow">Live admin workspace</p>
+              <h3>Check users and platform data</h3>
+            </div>
+            <label class="admin-search">
+              <span>Search records</span>
+              <input id="adminSearch" type="search" placeholder="Search user, phone, city, listing, plan">
+            </label>
+          </div>
+          <div class="admin-tabs" role="tablist" aria-label="Admin data tabs">
+            <button class="active" type="button" data-admin-tab="users">Users</button>
+            <button type="button" data-admin-tab="listings">Listings</button>
+            <button type="button" data-admin-tab="subscriptions">Subscriptions</button>
+            <button type="button" data-admin-tab="leads">Leads</button>
+            <button type="button" data-admin-tab="ads">Ads</button>
+            <button type="button" data-admin-tab="adEvents">Ad Events</button>
+            <button type="button" data-admin-tab="testimonials">Testimonials</button>
+          </div>
+          <form class="ad-create-form hidden" id="adCreateForm">
+            <div>
+              <p class="eyebrow">Sell ad package</p>
+              <h3 id="adFormTitle">Add advertisement</h3>
+            </div>
+            <label>Advertiser / campaign<input required id="adTitle" placeholder="e.g. Pune City Sponsor"></label>
+            <label>Placement
+              <select id="adPosition" required>
+                <option>Header</option>
+                <option>Homepage Body</option>
+                <option>Sidebar</option>
+                <option>Footer</option>
+                <option>In-Listing</option>
+                <option>Popup</option>
+                <option>Sponsored Search</option>
+              </select>
+              <span class="field-note" id="adSizeHint">Recommended image size: Header 1440 x 160 px.</span>
+            </label>
+            <label>City<input required id="adCity" placeholder="Pune"></label>
+            <label>Media type
+              <select id="adMediaType" required>
+                <option>Image</option>
+                <option>Video</option>
+                <option>Google AdSense</option>
+              </select>
+            </label>
+            <label class="ad-upload-field">Upload image/video
+              <input id="adMediaFile" type="file" accept="image/*,video/*">
+              <span class="field-note">Demo stores the selected file in this browser. Production should upload to server storage.</span>
+            </label>
+            <label>Media URL<input id="adMediaUrl" placeholder="https://example.com/ad-banner.jpg"></label>
+            <label>Target URL<input id="adTargetUrl" placeholder="https://advertiser-website.com"></label>
+            <label>Expiry date<input id="adExpiry" type="date" required></label>
+            <label>Ad pricing<input id="adPrice" value="Rs.5/Day" readonly></label>
+            <label>Status
+              <select id="adStatus" required>
+                <option>Active</option>
+                <option>Review</option>
+                <option>Paused</option>
+              </select>
+            </label>
+            <button class="primary-btn" type="submit" id="adSubmitBtn">Add Advertisement</button>
+            <button class="ghost-btn hidden" type="button" id="adCancelEditBtn">Cancel Edit</button>
+            <p id="adCreateStatus" class="form-status"></p>
+            <div class="ad-size-guide" aria-label="Recommended ad image sizes">
+              <strong>Recommended banner image sizes</strong>
+              <span>Header: 1440 x 160 px</span>
+              <span>Homepage Body: 1200 x 220 px</span>
+              <span>Sidebar: 600 x 600 px</span>
+              <span>Footer: 1200 x 260 px</span>
+              <span>In-Listing: 1000 x 180 px</span>
+              <span>Popup: 600 x 420 px</span>
+              <span>Sponsored Search: 1000 x 180 px</span>
+            </div>
+            <div class="ad-upload-preview hidden" id="adUploadPreview" aria-live="polite"></div>
+          </form>
+          <form class="content-create-form hidden" id="testimonialCreateForm">
+            <div>
+              <p class="eyebrow">Homepage content</p>
+              <h3>Add testimonial</h3>
+            </div>
+            <label>Person / source<input required id="testimonialName" placeholder="e.g. Meena, salon owner"></label>
+            <label>City<input id="testimonialCity" placeholder="Pune"></label>
+            <label>Status
+              <select id="testimonialStatus" required>
+                <option>Published</option>
+                <option>Draft</option>
+                <option>Hidden</option>
+              </select>
+            </label>
+            <label class="wide-field">Testimonial text<textarea required id="testimonialQuote" rows="4" placeholder="Customers can call or WhatsApp directly..."></textarea></label>
+            <button class="primary-btn" type="submit">Add Testimonial</button>
+            <p id="testimonialCreateStatus" class="form-status"></p>
+          </form>
+          <div class="admin-table-wrap">
+            <table class="admin-table">
+              <thead id="adminTableHead"></thead>
+              <tbody id="adminTableBody"></tbody>
+            </table>
+          </div>
+          <p id="adminStatus" class="form-status">Admin demo data is stored in this browser session. Connect the documented APIs for real production data.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="admin.js"></script>
+  </body>
+</html>

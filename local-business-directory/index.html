@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>India Local Connect | Hyperlocal Business Directory</title>
+    <meta name="description" content="Discover verified shops, service providers, food carts, repair workers, tutors, freelancers, and local vendors across India.">
+    <meta name="theme-color" content="#0f766e">
+    <meta property="og:title" content="India Local Connect">
+    <meta property="og:description" content="Search trusted local businesses by city, area, category, rating, and open-now status.">
+    <meta property="og:type" content="website">
+    <link rel="canonical" href="/">
+    <link rel="stylesheet" href="styles.css">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "India Local Connect",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "/?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="top-ad ad-slot" data-position="header">
+      <strong>Header ad</strong>
+      <span>Ad Size: 1440px X 160px image to be uploaded</span>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="India Local Connect home">
+        <span class="brand-mark">IL</span>
+        <span>
+          <strong id="brandName">India Local Connect</strong>
+          <small>Local trust, one tap away</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#discover">Categories</a>
+        <a href="#list-business">List Business</a>
+        <!--a href="admin.html">Admin Login</a-->
+      </nav>
+      <div class="header-actions">
+        <select id="languageSelect" aria-label="Language">
+          <option value="en">English</option>
+          <option value="hi">Hindi</option>
+          <option value="mr">Marathi</option>
+        </select>
+        <!--button id="renameBtn" class="ghost-btn">Edit Name</button-->
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Made for Indian shops, vendors, and home service providers</p>
+          <h1 data-i18n="heroTitle">Find trusted local businesses in every city, town, and village.</h1>
+          <p class="hero-subtitle" data-i18n="heroSubtitle">Search shops, repair services, tutors, medical stores, salons, food carts, freelancers, and more with WhatsApp-first contact.</p>
+          <form class="search-panel" id="searchForm">
+            <label>
+              <span>What do you need?</span>
+              <input id="searchInput" type="search" placeholder="Plumber, salon, medical store, sandwich cart">
+            </label>
+            <label>
+              <span>City</span>
+              <select id="cityFilter">
+                <option value="">All cities</option>
+              </select>
+            </label>
+            <label>
+              <span>Area</span>
+              <select id="areaFilter">
+                <option value="">All areas</option>
+              </select>
+            </label>
+            <button type="submit" class="primary-btn">Search</button>
+            <button type="button" class="near-btn" id="nearMeBtn">Near Me</button>
+          </form>
+          <div class="trust-row" aria-label="Platform highlights">
+            <span>Verified listings</span>
+            <span>Plumber</span>
+            <span>City-wise ads</span>
+          </div>
+        </div>
+        <div class="hero-panel" aria-label="Live marketplace preview">
+          <div class="phone-shell">
+            <div class="phone-top"></div>
+            <div class="phone-card accent">
+              <span>Featured nearby</span>
+              <strong>Shree Sai Electrician</strong>
+              <small>Open now · 4.8 rating · WhatsApp lead enabled</small>
+            </div>
+            <div class="phone-card">
+              <strong>Rani Medical & General</strong>
+              <small>Verified · Baner, Pune</small>
+            </div>
+            <div class="phone-card">
+              <strong>Fresh Bite Sandwich Cart</strong>
+              <small>Street vendor · Evening hours</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section split-section owner-priority" id="list-business">
+        <div>
+          <p class="eyebrow">Owner onboarding</p>
+          <h2>List a business in under two minutes</h2>
+          <p class="muted">The form is intentionally simple for low-end Android phones: name, category, area, WhatsApp, timings, photos, and plan. Owners can finish with OTP verification and Razorpay or UPI payment.</p>
+          <div class="plan-grid">
+            <article class="plan-card">
+              <span>Free Listing</span>
+              <strong>Rs.0</strong>
+              <p>Search visibility, phone number, address, and basic profile.</p>
+            </article>
+            <article class="plan-card highlighted">
+              <span>Premium</span>
+              <strong>Rs.5/Day</strong>
+              <p>Higher ranking, more photos, badge, and lead dashboard.</p>
+            </article>
+            <article class="plan-card">
+              <span>Featured</span>
+              <strong>Rs.10/Day</strong>
+              <p>Sponsored placement, priority visibility, WhatsApp lead button.</p>
+            </article>
+            <article class="plan-card">
+              <span>Advertising</span>
+              <strong>Rs.5/Day</strong>
+              <p>Banner, sidebar, popup, and sponsored search placements.</p>
+            </article>
+          </div>
+        </div>
+        <form class="owner-form" id="ownerForm">
+          <label>Business name<input required placeholder="e.g. Om Sai Shoe Repair"></label>
+          <label>Owner name<input required placeholder="Owner name"></label>
+          <label>WhatsApp number<input required inputmode="tel" placeholder="+91 98765 43210"></label>
+          <label>Category<select required id="ownerCategory"></select></label>
+          <label>City<input required placeholder="Pune"></label>
+          <label>Area<input required placeholder="Kothrud"></label>
+          <label>Plan<select><option>Free Listing</option><option>Premium - Rs.5/Day</option><option>Featured - Rs.10/Day</option></select></label>
+          <button class="primary-btn" type="submit">Create Draft Listing</button>
+          <p id="ownerStatus" class="form-status"></p>
+        </form>
+      </section>
+
+      <!--section class="stats-band" aria-label="Business model">
+        <div><strong>Free</strong><span>basic listing</span></div>
+        <div><strong>Rs.5/Day</strong><span>premium listing</span></div>
+        <div><strong>Rs.10/Day</strong><span>featured listing</span></div>
+        <div><strong>Rs.5/Day</strong><span>advertising pricing</span></div>
+      </section-->
+
+      <section class="section" id="discover">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Popular categories</p>
+            <h2>Built for real local work</h2>
+          </div>
+          <button class="ghost-btn" id="showAllBtn">Show all listings</button>
+        </div>
+        <div class="category-grid" id="categoryGrid"></div>
+      </section>
+
+      <section class="body-ad ad-slot" data-position="homepage-body">
+        <strong>Homepage banner ad</strong>
+        <span>Ad Size: 1200px X 220px image to be uploaded</span>
+      </section>
+
+      <section class="section listing-layout">
+        <aside class="filters-card">
+          <h2>Filters</h2>
+          <label>Category<select id="categoryFilter"><option value="">All categories</option></select></label>
+          <label>Rating<select id="ratingFilter"><option value="">Any rating</option><option value="4.5">4.5+</option><option value="4">4+</option><option value="3.5">3.5+</option></select></label>
+          <label class="check-row"><input type="checkbox" id="openNowFilter"> Open now</label>
+          <label class="check-row"><input type="checkbox" id="verifiedFilter"> Verified</label>
+          <label class="check-row"><input type="checkbox" id="premiumFilter"> Premium only</label>
+          <div class="side-ad ad-slot" data-position="sidebar">
+            <strong>Sidebar ad</strong>
+            <span>Ad Size: 600px X 600px image to be uploaded</span>
+          </div>
+        </aside>
+
+        <section class="results-area" aria-live="polite">
+          <div class="results-head">
+            <div>
+              <p class="eyebrow">Search results</p>
+              <h2 id="resultTitle">All businesses</h2>
+            </div>
+            <span id="resultCount" class="pill"></span>
+          </div>
+          <div class="business-list" id="businessList"></div>
+        </section>
+      </section>
+
+      <section class="body-ad ad-slot" data-position="homepage-body">
+        <strong>Video/image ad slot</strong>
+        <span>Ad Size: 1200px X 220px image to be uploaded</span>
+      </section>
+
+      <section class="section testimonials">
+        <div>
+          <p class="eyebrow">Trust signals</p>
+          <h2>Designed for people who run businesses from phones, shops, carts, and homes.</h2>
+        </div>
+        <div class="testimonial-list" id="testimonialList"></div>
+      </section>
+    </main>
+
+    <footer class="footer-ad ad-slot" data-position="footer">
+      <strong>Footer banner ad</strong>
+      <span>Ad Size: 1200px X 260px image to be uploaded</span>
+    </footer>
+
+    <div class="popup-ad ad-slot" id="popupAd" data-position="popup" role="dialog" aria-modal="false" aria-label="Promotional advertisement">
+      <button id="closePopup" aria-label="Close popup">×</button>
+      <strong>Popup ad</strong>
+      <span>Ad Size: 600px X 420px image to be uploaded</span>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

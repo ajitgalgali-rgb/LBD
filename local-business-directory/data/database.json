@@ -1,0 +1,488 @@
+{
+  "businesses": [
+    {
+      "name": "Shree Sai Electrician",
+      "category": "Electricians",
+      "owner": "Mahesh Jadhav",
+      "phone": "+91 98220 44118",
+      "city": "Pune",
+      "area": "Baner",
+      "rating": 4.8,
+      "reviews": 218,
+      "open": true,
+      "verified": true,
+      "premium": "Featured",
+      "hours": "8:00 AM - 10:00 PM",
+      "initials": "SE"
+    },
+    {
+      "name": "Rani Medical & General",
+      "category": "Medical Stores",
+      "owner": "Rani Patil",
+      "phone": "+91 98765 12340",
+      "city": "Nashik",
+      "area": "College Road",
+      "rating": 4.7,
+      "reviews": 146,
+      "open": true,
+      "verified": true,
+      "premium": "Premium",
+      "hours": "7:30 AM - 11:00 PM",
+      "initials": "RM"
+    },
+    {
+      "name": "Fresh Bite Sandwich Cart",
+      "category": "Food Carts",
+      "owner": "Imran Shaikh",
+      "phone": "+91 90044 77880",
+      "city": "Mumbai",
+      "area": "Dadar",
+      "rating": 4.5,
+      "reviews": 312,
+      "open": false,
+      "verified": true,
+      "premium": "Free",
+      "hours": "5:00 PM - 11:30 PM",
+      "initials": "FB"
+    },
+    {
+      "name": "Om Sai Shoe Repair",
+      "category": "Cobbler",
+      "owner": "Suresh More",
+      "phone": "+91 78880 22011",
+      "city": "Nagpur",
+      "area": "Sitabuldi",
+      "rating": 4.3,
+      "reviews": 89,
+      "open": true,
+      "verified": false,
+      "premium": "Free",
+      "hours": "9:00 AM - 8:00 PM",
+      "initials": "OS"
+    },
+    {
+      "name": "Asha Home Tuition",
+      "category": "Tuition Teachers",
+      "owner": "Asha Kulkarni",
+      "phone": "+91 97666 90112",
+      "city": "Pune",
+      "area": "Kothrud",
+      "rating": 4.9,
+      "reviews": 74,
+      "open": true,
+      "verified": true,
+      "premium": "Featured",
+      "hours": "4:00 PM - 9:00 PM",
+      "initials": "AT"
+    },
+    {
+      "name": "QuickFix Bike Mechanics",
+      "category": "Mechanics",
+      "owner": "Rohit Yadav",
+      "phone": "+91 91234 56789",
+      "city": "Indore",
+      "area": "Vijay Nagar",
+      "rating": 4.2,
+      "reviews": 131,
+      "open": true,
+      "verified": true,
+      "premium": "Premium",
+      "hours": "8:30 AM - 9:30 PM",
+      "initials": "QB"
+    },
+    {
+      "name": "Style Street Hair Studio",
+      "category": "Salons",
+      "owner": "Neha Salunkhe",
+      "phone": "+91 98190 33445",
+      "city": "Thane",
+      "area": "Naupada",
+      "rating": 4.6,
+      "reviews": 128,
+      "open": true,
+      "verified": true,
+      "premium": "Premium",
+      "hours": "10:00 AM - 9:00 PM",
+      "initials": "SS"
+    }
+  ],
+  "users": [
+    {
+      "id": "USR-1001",
+      "name": "Mahesh Jadhav",
+      "role": "business_owner",
+      "phone": "+91 98220 44118",
+      "city": "Pune",
+      "status": "Active",
+      "joined": "2026-03-12",
+      "listings": 1
+    },
+    {
+      "id": "USR-1002",
+      "name": "Rani Patil",
+      "role": "business_owner",
+      "phone": "+91 98765 12340",
+      "city": "Nashik",
+      "status": "Active",
+      "joined": "2026-02-24",
+      "listings": 1
+    },
+    {
+      "id": "USR-1003",
+      "name": "Imran Shaikh",
+      "role": "business_owner",
+      "phone": "+91 90044 77880",
+      "city": "Mumbai",
+      "status": "Pending KYC",
+      "joined": "2026-04-04",
+      "listings": 1
+    },
+    {
+      "id": "USR-1004",
+      "name": "Anita Deshmukh",
+      "role": "city_admin",
+      "phone": "+91 92222 44111",
+      "city": "Pune",
+      "status": "Active",
+      "joined": "2026-01-10",
+      "listings": 0
+    },
+    {
+      "id": "USR-1005",
+      "name": "Platform Owner",
+      "role": "super_admin",
+      "phone": "+91 90000 00001",
+      "city": "India",
+      "status": "Active",
+      "joined": "2026-01-01",
+      "listings": 0
+    },
+    {
+      "id": "USR-1006",
+      "name": "Neha Salunkhe",
+      "role": "business_owner",
+      "phone": "+91 98190 33445",
+      "city": "Thane",
+      "status": "Active",
+      "joined": "2026-05-21",
+      "listings": 1
+    }
+  ],
+  "listings": [
+    {
+      "id": "LST-2101",
+      "business": "Shree Sai Electrician",
+      "owner": "Mahesh Jadhav",
+      "city": "Pune",
+      "plan": "Featured",
+      "status": "Approved",
+      "verification": "Verified"
+    },
+    {
+      "id": "LST-2102",
+      "business": "Rani Medical & General",
+      "owner": "Rani Patil",
+      "city": "Nashik",
+      "plan": "Premium",
+      "status": "Approved",
+      "verification": "Verified"
+    },
+    {
+      "id": "LST-2103",
+      "business": "Fresh Bite Sandwich Cart",
+      "owner": "Imran Shaikh",
+      "city": "Mumbai",
+      "plan": "Free",
+      "status": "Pending",
+      "verification": "Phone only"
+    },
+    {
+      "id": "LST-2104",
+      "business": "Om Sai Shoe Repair",
+      "owner": "Suresh More",
+      "city": "Nagpur",
+      "plan": "Free",
+      "status": "Pending",
+      "verification": "Unverified"
+    },
+    {
+      "id": "LST-2105",
+      "business": "Style Street Hair Studio",
+      "owner": "Neha Salunkhe",
+      "city": "Thane",
+      "plan": "Premium",
+      "status": "Approved",
+      "verification": "Verified"
+    },
+    {
+      "id": "LST-2106",
+      "business": "Asha Home Tuition",
+      "owner": "Asha Kulkarni",
+      "city": "Pune",
+      "plan": "Featured",
+      "status": "Approved",
+      "verification": "Verified"
+    },
+    {
+      "id": "LST-2107",
+      "business": "QuickFix Bike Mechanics",
+      "owner": "Rohit Yadav",
+      "city": "Indore",
+      "plan": "Premium",
+      "status": "Approved",
+      "verification": "Verified"
+    }
+  ],
+  "subscriptions": [
+    {
+      "id": "SUB-501",
+      "business": "Shree Sai Electrician",
+      "plan": "Featured",
+      "amount": "Rs.10/Day",
+      "payment": "Paid",
+      "renews": "2026-06-12",
+      "invoice": "GST-INV-501"
+    },
+    {
+      "id": "SUB-502",
+      "business": "Rani Medical & General",
+      "plan": "Premium",
+      "amount": "Rs.5/Day",
+      "payment": "Paid",
+      "renews": "2026-06-24",
+      "invoice": "GST-INV-502"
+    },
+    {
+      "id": "SUB-503",
+      "business": "QuickFix Bike Mechanics",
+      "plan": "Premium",
+      "amount": "Rs.5/Day",
+      "payment": "Reminder due",
+      "renews": "2026-06-18",
+      "invoice": "Draft"
+    }
+  ],
+  "leads": [
+    {
+      "id": "LED-9001",
+      "business": "Shree Sai Electrician",
+      "type": "WhatsApp",
+      "visitor": "Visitor from Baner",
+      "city": "Pune",
+      "time": "Today 10:20 AM",
+      "status": "New"
+    },
+    {
+      "id": "LED-9002",
+      "business": "Rani Medical & General",
+      "type": "Call",
+      "visitor": "Visitor from College Road",
+      "city": "Nashik",
+      "time": "Today 9:05 AM",
+      "status": "Viewed"
+    },
+    {
+      "id": "LED-9003",
+      "business": "Asha Home Tuition",
+      "type": "Direction",
+      "visitor": "Parent search",
+      "city": "Pune",
+      "time": "Yesterday",
+      "status": "New"
+    }
+  ],
+  "ads": [
+    {
+      "id": "ADS-301",
+      "title": "Pune City Sponsor",
+      "position": "Header",
+      "city": "Pune",
+      "expiry": "2026-08-31",
+      "price": "Rs.5/Day",
+      "media": "Image",
+      "mediaType": "Image",
+      "impressions": "24,00,001",
+      "clicks": "18,420",
+      "status": "Active",
+      "lastEvent": "2026-05-23T08:23:41.379Z"
+    },
+    {
+      "id": "ADS-302",
+      "title": "Coaching Class Banner",
+      "position": "Homepage Body",
+      "city": "Nashik",
+      "expiry": "2026-06-30",
+      "price": "Rs.5/Day",
+      "media": "Image",
+      "mediaType": "Image",
+      "impressions": "8,20,003",
+      "clicks": "5,110",
+      "status": "Active",
+      "lastEvent": "2026-05-23T08:23:48.468Z"
+    },
+    {
+      "id": "ADS-303",
+      "title": "Mechanic Search Boost",
+      "position": "In-Listing",
+      "city": "Indore",
+      "expiry": "2026-05-28",
+      "price": "Rs.5/Day",
+      "media": "Image",
+      "mediaType": "Image",
+      "impressions": "91,002",
+      "clicks": "840",
+      "status": "Active",
+      "lastEvent": "2026-05-23T08:23:47.347Z"
+    },
+    {
+      "id": "ADS-304",
+      "title": "Local Services Sidebar",
+      "position": "Sidebar",
+      "city": "Pune",
+      "expiry": "2026-07-31",
+      "price": "Rs.5/Day",
+      "media": "Image",
+      "mediaType": "Image",
+      "impressions": "2",
+      "clicks": "0",
+      "status": "Active",
+      "lastEvent": "2026-05-23T08:23:45.609Z"
+    },
+    {
+      "id": "ADS-305",
+      "title": "Footer City Package",
+      "position": "Footer",
+      "city": "India",
+      "expiry": "2026-07-31",
+      "price": "Rs.5/Day",
+      "media": "Image",
+      "mediaType": "Image",
+      "impressions": "1",
+      "clicks": "0",
+      "status": "Active",
+      "lastEvent": "2026-05-23T08:23:49.000Z"
+    },
+    {
+      "id": "ADS-306",
+      "title": "Launch Popup Promo",
+      "position": "Popup",
+      "city": "India",
+      "expiry": "2026-07-31",
+      "price": "Rs.5/Day",
+      "media": "Image",
+      "mediaType": "Image",
+      "impressions": "1",
+      "clicks": "0",
+      "status": "Active",
+      "lastEvent": "2026-05-23T08:51:21.905Z"
+    }
+  ],
+  "adEvents": [
+    {
+      "id": "EVT-1779526281905-401",
+      "adId": "ADS-306",
+      "title": "Launch Popup Promo",
+      "type": "Impression",
+      "position": "Popup",
+      "city": "India",
+      "time": "23/5/2026, 2:21:21 pm"
+    },
+    {
+      "id": "EVT-1779524629000-789",
+      "adId": "ADS-305",
+      "title": "Footer City Package",
+      "type": "Impression",
+      "position": "Footer",
+      "city": "India",
+      "time": "23/5/2026, 1:53:49 pm"
+    },
+    {
+      "id": "EVT-1779524628468-199",
+      "adId": "ADS-302",
+      "title": "Coaching Class Banner",
+      "type": "Impression",
+      "position": "Homepage Body",
+      "city": "Nashik",
+      "time": "23/5/2026, 1:53:48 pm"
+    },
+    {
+      "id": "EVT-1779524627348-198",
+      "adId": "ADS-303",
+      "title": "Mechanic Search Boost",
+      "type": "Impression",
+      "position": "In-Listing",
+      "city": "Indore",
+      "time": "23/5/2026, 1:53:47 pm"
+    },
+    {
+      "id": "EVT-1779524625610-99",
+      "adId": "ADS-304",
+      "title": "Local Services Sidebar",
+      "type": "Impression",
+      "position": "Sidebar",
+      "city": "Pune",
+      "time": "23/5/2026, 1:53:45 pm"
+    },
+    {
+      "id": "EVT-1779524625050-9",
+      "adId": "ADS-302",
+      "title": "Coaching Class Banner",
+      "type": "Impression",
+      "position": "Homepage Body",
+      "city": "Nashik",
+      "time": "23/5/2026, 1:53:45 pm"
+    },
+    {
+      "id": "EVT-1779524621379-992",
+      "adId": "ADS-301",
+      "title": "Pune City Sponsor",
+      "type": "Impression",
+      "position": "Header",
+      "city": "Pune",
+      "time": "23/5/2026, 1:53:41 pm"
+    },
+    {
+      "id": "EVT-1779524263110-320",
+      "adId": "ADS-303",
+      "title": "Mechanic Search Boost",
+      "type": "Impression",
+      "position": "In-Listing",
+      "city": "Indore",
+      "time": "23/5/2026, 1:47:43 pm"
+    },
+    {
+      "id": "EVT-1779524261555-219",
+      "adId": "ADS-304",
+      "title": "Local Services Sidebar",
+      "type": "Impression",
+      "position": "Sidebar",
+      "city": "Pune",
+      "time": "23/5/2026, 1:47:41 pm"
+    },
+    {
+      "id": "EVT-1779524260440-999",
+      "adId": "ADS-302",
+      "title": "Coaching Class Banner",
+      "type": "Impression",
+      "position": "Homepage Body",
+      "city": "Nashik",
+      "time": "23/5/2026, 1:47:40 pm"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "TST-101",
+      "name": "Meena, salon owner",
+      "city": "Pune",
+      "quote": "Customers can call or WhatsApp directly. I do not need to learn complicated software.",
+      "status": "Published"
+    },
+    {
+      "id": "TST-102",
+      "name": "Partner dashboard preview",
+      "city": "Nashik",
+      "quote": "City admin approval keeps the listings clean, and local ad packages make revenue possible from day one.",
+      "status": "Published"
+    }
+  ]
+}
